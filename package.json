@@ -1,0 +1,9 @@
+{
+  "name": "lodging-hms",
+  "version": "1.0.0",
+  "description": "Simple full-stack hotel management system",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  }
+}

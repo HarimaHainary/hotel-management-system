@@ -1,0 +1,38 @@
+{
+  "customers": [
+    {
+      "customer_id": 1,
+      "name": "Harima Boro",
+      "phone": "5096321009",
+      "email": "hari@123",
+      "address": "baksa",
+      "id_proof": "12436902762"
+    }
+  ],
+  "rooms": [
+    {
+      "room_id": 1,
+      "room_number": "214",
+      "room_type": "Single",
+      "price": 600,
+      "status": "Occupied"
+    }
+  ],
+  "bookings": [
+    {
+      "booking_id": 1,
+      "customer_id": 1,
+      "room_id": 1,
+      "check_in": "2026-04-28",
+      "check_out": "2026-04-29",
+      "status": "Booked",
+      "total_amount": 600,
+      "payment": {
+        "payment_id": 1777377878348,
+        "amount": 600,
+        "payment_status": "Pending",
+        "payment_date": null
+      }
+    }
+  ]
+}
